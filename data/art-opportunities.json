@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-27T08:48:45.899047+00:00",
+  "updatedAt": "2026-11-30T08:44:03.060636+00:00",
   "sources": {
-    "On the Move": 155,
+    "On the Move": 159,
     "Existing Everything Art listing": 9
   },
   "opportunities": [
@@ -1462,6 +1462,19 @@
       "status": "Directory listing; verify with organizer"
     },
     {
+      "title": "Narva Art Residency: Artistic Research Fellowship 2027 on ‘Commoning Securities, Green Practices and Livelihoods’ (Estonia)",
+      "organization": "Narva Art Residency",
+      "description": "Residencies. Application deadline: 2026-12-28. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/narva-art-residency-artistic-research-fellowship-2027-commoning-securities-green-practices-and",
+      "deadline": "2026-12-28",
+      "discipline": "interdisciplinary",
+      "type": "residency fellowship",
+      "features": "",
+      "country": "Estonia",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
       "title": "AIR InSILo: 2027 Residency ‘When the Hourless Seeps’ (Austria)",
       "organization": "AIR InSILo",
       "description": "Residencies. Application deadline: 2026-12-30. Confirm eligibility, fees and details with the organizer.",
@@ -1484,6 +1497,19 @@
       "type": "residency",
       "features": "",
       "country": "Austria",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
+      "title": "ΚΟΙΝΩΝΩ: Residency Responding to Traditional Dovecotes (Greece)",
+      "organization": "ΚΟΙΝΩΝΩ",
+      "description": "Residencies. Application deadline: 2026-12-30. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/koinono-residency-responding-traditional-dovecotes-greece",
+      "deadline": "2026-12-30",
+      "discipline": "interdisciplinary",
+      "type": "residency",
+      "features": "",
+      "country": "Greece",
       "source": "On the Move",
       "status": "Directory listing; verify with organizer"
     },
@@ -1579,6 +1605,19 @@
       "status": "Directory listing; verify with organizer"
     },
     {
+      "title": "George Town Festival: 2027 International Open Call (Malaysia)",
+      "organization": "George Town Festival",
+      "description": "Presenting work. Application deadline: 2026-12-31. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/george-town-festival-2027-international-open-call-malaysia",
+      "deadline": "2026-12-31",
+      "discipline": "interdisciplinary",
+      "type": "open-call exhibition",
+      "features": "",
+      "country": "Malaysia",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
       "title": "Kiruna 2029 European Capital of Culture: Artistic Projects and Early Ideas (Sweden)",
       "organization": "Kiruna 2029 European Capital of Culture",
       "description": "Project funding. Application deadline: 2026-12-31. Confirm eligibility, fees and details with the organizer.",
@@ -1614,6 +1653,19 @@
       "type": "grant",
       "features": "",
       "country": "Sweden",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
+      "title": "Maja Arte Contemporanea Photography Residency 2027 for Women Artists (Italy)",
+      "organization": "On the Move",
+      "description": "Residencies. Application deadline: 2026-12-31. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/maja-arte-contemporanea-photography-residency-2027-women-artists-italy",
+      "deadline": "2026-12-31",
+      "discipline": "photo",
+      "type": "residency",
+      "features": "",
+      "country": "Italy",
       "source": "On the Move",
       "status": "Directory listing; verify with organizer"
     },
