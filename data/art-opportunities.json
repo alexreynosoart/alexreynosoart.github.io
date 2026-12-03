@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-02T03:05:36.222105+00:00",
+  "updatedAt": "2026-12-03T07:51:18.254657+00:00",
   "sources": {
-    "On the Move": 116,
+    "On the Move": 118,
     "Existing Everything Art listing": 9
   },
   "opportunities": [
@@ -704,6 +704,32 @@
       "type": "fellowship grant",
       "features": "",
       "country": "United States",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
+      "title": "Veneto Residency Centre: Artist Residency in Performing Arts 2027 (Italy)",
+      "organization": "Veneto Residency Centre",
+      "description": "Residencies. Application deadline: 2026-12-15. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/veneto-residency-centre-artist-residency-performing-arts-2027-italy",
+      "deadline": "2026-12-15",
+      "discipline": "interdisciplinary",
+      "type": "residency",
+      "features": "",
+      "country": "Italy",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
+      "title": "EUNIC: Network Manager Job (Belgium)",
+      "organization": "EUNIC",
+      "description": "Jobs. Application deadline: 2026-12-17. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/eunic-network-manager-job-belgium",
+      "deadline": "2026-12-17",
+      "discipline": "interdisciplinary",
+      "type": "job",
+      "features": "",
+      "country": "Belgium",
       "source": "On the Move",
       "status": "Directory listing; verify with organizer"
     },
