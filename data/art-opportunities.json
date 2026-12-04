@@ -1,49 +1,10 @@
 {
-  "updatedAt": "2026-12-03T07:51:18.254657+00:00",
+  "updatedAt": "2026-12-04T08:03:33.183675+00:00",
   "sources": {
-    "On the Move": 118,
+    "On the Move": 117,
     "Existing Everything Art listing": 9
   },
   "opportunities": [
-    {
-      "title": "DeVos Institute: Global Executive Arts Management Fellowship 2027–2029 (USA)",
-      "organization": "DeVos Institute",
-      "description": "Training. Application deadline: 2026-12-03. Confirm eligibility, fees and details with the organizer.",
-      "url": "https://on-the-move.org/index%2Ephp/news/devos-institute-global-executive-arts-management-fellowship-2027-2029-usa",
-      "deadline": "2026-12-03",
-      "discipline": "interdisciplinary",
-      "type": "training fellowship",
-      "features": "",
-      "country": "United States",
-      "source": "On the Move",
-      "status": "Directory listing; verify with organizer"
-    },
-    {
-      "title": "DeVos Institute: Global Executive Arts Management Fellowship 2027–2029 (USA)",
-      "organization": "DeVos Institute",
-      "description": "Training. Application deadline: 2026-12-03. Confirm eligibility, fees and details with the organizer.",
-      "url": "https://on-the-move.org/index%2ephp/news/devos-institute-global-executive-arts-management-fellowship-2027-2029-usa",
-      "deadline": "2026-12-03",
-      "discipline": "interdisciplinary",
-      "type": "training fellowship",
-      "features": "",
-      "country": "United States",
-      "source": "On the Move",
-      "status": "Directory listing; verify with organizer"
-    },
-    {
-      "title": "DeVos Institute: Global Executive Arts Management Fellowship 2027–2029 (USA)",
-      "organization": "DeVos Institute",
-      "description": "Training. Application deadline: 2026-12-03. Confirm eligibility, fees and details with the organizer.",
-      "url": "https://on-the-move.org/news/devos-institute-global-executive-arts-management-fellowship-2027-2029-usa",
-      "deadline": "2026-12-03",
-      "discipline": "interdisciplinary",
-      "type": "training fellowship",
-      "features": "",
-      "country": "United States",
-      "source": "On the Move",
-      "status": "Directory listing; verify with organizer"
-    },
     {
       "title": "African–European Museum Partnership: Funding for Exhibitions and Public Engagement Initiatives",
       "organization": "African–European Museum Partnership",
@@ -903,6 +864,19 @@
       "status": "Directory listing; verify with organizer"
     },
     {
+      "title": "Professional Dance Education in Prison Contexts Training 2027 (Italy)",
+      "organization": "On the Move",
+      "description": "Training. Application deadline: 2026-12-23. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/professional-dance-education-prison-contexts-training-2027-italy",
+      "deadline": "2026-12-23",
+      "discipline": "dance",
+      "type": "training",
+      "features": "",
+      "country": "Italy",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
       "title": "Narva Art Residency: Artistic Research Fellowship 2027 on ‘Commoning Securities, Green Practices and Livelihoods’ (Estonia)",
       "organization": "Narva Art Residency",
       "description": "Residencies. Application deadline: 2026-12-28. Confirm eligibility, fees and details with the organizer.",
@@ -951,6 +925,19 @@
       "type": "residency",
       "features": "",
       "country": "",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
+      "title": "Gibanica Biennial of Contemporary Dance: Dance Criticism Workshop 2027 (Slovenia)",
+      "organization": "Gibanica Biennial of Contemporary Dance",
+      "description": "Training. Application deadline: 2026-12-30. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/gibanica-biennial-contemporary-dance-dance-criticism-workshop-2027-slovenia",
+      "deadline": "2026-12-30",
+      "discipline": "dance",
+      "type": "training",
+      "features": "",
+      "country": "Slovenia",
       "source": "On the Move",
       "status": "Directory listing; verify with organizer"
     },
