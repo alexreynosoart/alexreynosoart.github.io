@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-04T08:03:33.183675+00:00",
+  "updatedAt": "2026-12-04T20:59:56.072100+00:00",
   "sources": {
-    "On the Move": 117,
+    "On the Move": 118,
     "Existing Everything Art listing": 9
   },
   "opportunities": [
@@ -613,6 +613,19 @@
       "type": "open-call exhibition",
       "features": "",
       "country": "Switzerland",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
+      "title": "European Network of Migrant Women: Art Curator Job (Remote, Belgium)",
+      "organization": "European Network of Migrant Women",
+      "description": "Jobs. Application deadline: 2026-12-15. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/european-network-migrant-women-art-curator-job-remote-belgium",
+      "deadline": "2026-12-15",
+      "discipline": "interdisciplinary",
+      "type": "job",
+      "features": "",
+      "country": "Belgium",
       "source": "On the Move",
       "status": "Directory listing; verify with organizer"
     },
