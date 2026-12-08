@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-08T02:19:26.729868+00:00",
+  "updatedAt": "2026-12-08T18:48:30.473881+00:00",
   "sources": {
-    "On the Move": 96,
+    "On the Move": 97,
     "Existing Everything Art listing": 9
   },
   "opportunities": [
@@ -951,6 +951,19 @@
       "type": "open-call exhibition",
       "features": "",
       "country": "Finland",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
+      "title": "Shotput/Cove Park: Sidekick Residency 2027 for Duos (UK)",
+      "organization": "Shotput/Cove Park",
+      "description": "Residencies. Application deadline: 2027-01-15. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/shotputcove-park-sidekick-residency-2027-duos-uk",
+      "deadline": "2027-01-15",
+      "discipline": "interdisciplinary",
+      "type": "residency",
+      "features": "",
+      "country": "United Kingdom",
       "source": "On the Move",
       "status": "Directory listing; verify with organizer"
     },
