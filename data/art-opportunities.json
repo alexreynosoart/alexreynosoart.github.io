@@ -1,75 +1,10 @@
 {
-  "updatedAt": "2026-12-07T08:36:38.090267+00:00",
+  "updatedAt": "2026-12-08T02:19:26.729868+00:00",
   "sources": {
-    "On the Move": 97,
+    "On the Move": 96,
     "Existing Everything Art listing": 9
   },
   "opportunities": [
-    {
-      "title": "ARCHAIVE: Residency on AI and Cultural Memory 2027 (Germany, Italy, Netherlands, Portugal, Spain, Remote)",
-      "organization": "ARCHAIVE",
-      "description": "Residencies. Application deadline: 2026-12-07. Confirm eligibility, fees and details with the organizer.",
-      "url": "https://on-the-move.org/index%2ephp/news/archaive-residency-ai-and-cultural-memory-2027-germany-italy-netherlands-portugal-spain-remote",
-      "deadline": "2026-12-07",
-      "discipline": "interdisciplinary",
-      "type": "residency",
-      "features": "",
-      "country": "",
-      "source": "On the Move",
-      "status": "Directory listing; verify with organizer"
-    },
-    {
-      "title": "ARCHAIVE: Residency on AI and Cultural Memory 2027 (Germany, Italy, Netherlands, Portugal, Spain, Remote)",
-      "organization": "ARCHAIVE",
-      "description": "Residencies. Application deadline: 2026-12-07. Confirm eligibility, fees and details with the organizer.",
-      "url": "https://on-the-move.org/news/archaive-residency-ai-and-cultural-memory-2027-germany-italy-netherlands-portugal-spain-remote",
-      "deadline": "2026-12-07",
-      "discipline": "interdisciplinary",
-      "type": "residency",
-      "features": "",
-      "country": "",
-      "source": "On the Move",
-      "status": "Directory listing; verify with organizer"
-    },
-    {
-      "title": "Frankfurt Moves! Residency 2027 for Emerging Performing Artists Trained in Africa, Asia, Latin America or the WANA Region (Germany)",
-      "organization": "On the Move",
-      "description": "Residencies. Application deadline: 2026-12-07. Confirm eligibility, fees and details with the organizer.",
-      "url": "https://on-the-move.org/index%2Ephp/news/frankfurt-moves-residency-2027-emerging-performing-artists-trained-africa-asia-latin-america",
-      "deadline": "2026-12-07",
-      "discipline": "interdisciplinary",
-      "type": "residency",
-      "features": "",
-      "country": "Germany",
-      "source": "On the Move",
-      "status": "Directory listing; verify with organizer"
-    },
-    {
-      "title": "Frankfurt Moves! Residency 2027 for Emerging Performing Artists Trained in Africa, Asia, Latin America or the WANA Region (Germany)",
-      "organization": "On the Move",
-      "description": "Residencies. Application deadline: 2026-12-07. Confirm eligibility, fees and details with the organizer.",
-      "url": "https://on-the-move.org/index%2ephp/news/frankfurt-moves-residency-2027-emerging-performing-artists-trained-africa-asia-latin-america",
-      "deadline": "2026-12-07",
-      "discipline": "interdisciplinary",
-      "type": "residency",
-      "features": "",
-      "country": "Germany",
-      "source": "On the Move",
-      "status": "Directory listing; verify with organizer"
-    },
-    {
-      "title": "Frankfurt Moves! Residency 2027 for Emerging Performing Artists Trained in Africa, Asia, Latin America or the WANA Region (Germany)",
-      "organization": "On the Move",
-      "description": "Residencies. Application deadline: 2026-12-07. Confirm eligibility, fees and details with the organizer.",
-      "url": "https://on-the-move.org/news/frankfurt-moves-residency-2027-emerging-performing-artists-trained-africa-asia-latin-america",
-      "deadline": "2026-12-07",
-      "discipline": "interdisciplinary",
-      "type": "residency",
-      "features": "",
-      "country": "Germany",
-      "source": "On the Move",
-      "status": "Directory listing; verify with organizer"
-    },
     {
       "title": "IN SITU: Online Support and Immersive Lab for Emerging Artists Creating in Public Space (3rd Call)",
       "organization": "IN SITU",
@@ -617,6 +552,19 @@
       "status": "Directory listing; verify with organizer"
     },
     {
+      "title": "OASis In the Park 2027 in Photography and Moving Image (Italy)",
+      "organization": "On the Move",
+      "description": "Residencies. Application deadline: 2026-12-24. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/oasis-park-2027-photography-and-moving-image-italy",
+      "deadline": "2026-12-24",
+      "discipline": "photo",
+      "type": "residency",
+      "features": "",
+      "country": "Italy",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
       "title": "Narva Art Residency: Artistic Research Fellowship 2027 on ‘Commoning Securities, Green Practices and Livelihoods’ (Estonia)",
       "organization": "Narva Art Residency",
       "description": "Residencies. Application deadline: 2026-12-28. Confirm eligibility, fees and details with the organizer.",
@@ -626,6 +574,19 @@
       "type": "residency fellowship",
       "features": "",
       "country": "Estonia",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
+      "title": "Ukrainian Cultural Foundation/Cultural Vistas: Artistic Mobility for Ukrainian Arts Workers 2027",
+      "organization": "Ukrainian Cultural Foundation/Cultural Vistas",
+      "description": "Meeting & networking. Application deadline: 2026-12-28. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/ukrainian-cultural-foundationcultural-vistas-artistic-mobility-ukrainian-arts-workers-2027",
+      "deadline": "2026-12-28",
+      "discipline": "interdisciplinary",
+      "type": "resource",
+      "features": "",
+      "country": "United Kingdom",
       "source": "On the Move",
       "status": "Directory listing; verify with organizer"
     },
@@ -665,6 +626,19 @@
       "type": "residency",
       "features": "",
       "country": "",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
+      "title": "G. & A. Mamidakis Foundation Art Prize 2027 (Greece)",
+      "organization": "On the Move",
+      "description": "Project funding. Application deadline: 2026-12-30. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/g-mamidakis-foundation-art-prize-2027-greece",
+      "deadline": "2026-12-30",
+      "discipline": "interdisciplinary",
+      "type": "grant competition",
+      "features": "",
+      "country": "Greece",
       "source": "On the Move",
       "status": "Directory listing; verify with organizer"
     },
@@ -847,6 +821,19 @@
       "type": "residency",
       "features": "",
       "country": "Italy",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
+      "title": "Transforming Trash: 2027 Artist in Residence (USA)",
+      "organization": "Transforming Trash",
+      "description": "Residencies. Application deadline: 2026-12-31. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/transforming-trash-2027-artist-residence-usa",
+      "deadline": "2026-12-31",
+      "discipline": "interdisciplinary",
+      "type": "residency",
+      "features": "",
+      "country": "United States",
       "source": "On the Move",
       "status": "Directory listing; verify with organizer"
     },
