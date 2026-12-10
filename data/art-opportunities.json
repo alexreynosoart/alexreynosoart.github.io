@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-10T03:20:55.900846+00:00",
+  "updatedAt": "2026-12-10T23:09:01.521320+00:00",
   "sources": {
-    "On the Move": 126,
+    "On the Move": 129,
     "Existing Everything Art listing": 9
   },
   "opportunities": [
@@ -1111,6 +1111,19 @@
       "status": "Directory listing; verify with organizer"
     },
     {
+      "title": "Ren AiR 2027 Digital Residency (Online)",
+      "organization": "On the Move",
+      "description": "Residencies. Application deadline: 2026-12-31. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/ren-air-2027-digital-residency-online",
+      "deadline": "2026-12-31",
+      "discipline": "digital",
+      "type": "residency",
+      "features": "",
+      "country": "",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
       "title": "Transforming Trash: 2027 Artist in Residence (USA)",
       "organization": "Transforming Trash",
       "description": "Residencies. Application deadline: 2026-12-31. Confirm eligibility, fees and details with the organizer.",
@@ -1185,6 +1198,19 @@
       "type": "job",
       "features": "",
       "country": "Luxembourg",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
+      "title": "Arab Arts Focus: 2027 Call for Arab Performances (Egypt)",
+      "organization": "Arab Arts Focus",
+      "description": "Presenting work. Application deadline: 2027-01-09. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/arab-arts-focus-2027-call-arab-performances-egypt",
+      "deadline": "2027-01-09",
+      "discipline": "interdisciplinary",
+      "type": "open-call exhibition",
+      "features": "",
+      "country": "",
       "source": "On the Move",
       "status": "Directory listing; verify with organizer"
     },
@@ -1432,6 +1458,19 @@
       "type": "grant",
       "features": "",
       "country": "Japan",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
+      "title": "Segni d’infanzia associazione artistica e culturale: ForesTEEN Academy 2027 (Italy)",
+      "organization": "Segni d’infanzia associazione artistica e culturale",
+      "description": "Residencies. Application deadline: 2027-02-22. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/segni-dinfanzia-associazione-artistica-e-culturale-foresteen-academy-2027-italy",
+      "deadline": "2027-02-22",
+      "discipline": "interdisciplinary",
+      "type": "residency",
+      "features": "",
+      "country": "Italy",
       "source": "On the Move",
       "status": "Directory listing; verify with organizer"
     },
