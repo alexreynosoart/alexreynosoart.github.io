@@ -1,62 +1,10 @@
 {
-  "updatedAt": "2026-12-10T23:09:01.521320+00:00",
+  "updatedAt": "2026-12-11T15:25:11.928608+00:00",
   "sources": {
-    "On the Move": 129,
+    "On the Move": 130,
     "Existing Everything Art listing": 9
   },
   "opportunities": [
-    {
-      "title": "Anna Lindh Foundation: ALFinMOTION Mobility Programme in the Mediterranean #4",
-      "organization": "Anna Lindh Foundation",
-      "description": "Project funding. Application deadline: 2026-12-10. Confirm eligibility, fees and details with the organizer.",
-      "url": "https://on-the-move.org/news/anna-lindh-foundation-alfinmotion-mobility-programme-mediterranean-4",
-      "deadline": "2026-12-10",
-      "discipline": "interdisciplinary",
-      "type": "grant",
-      "features": "",
-      "country": "",
-      "source": "On the Move",
-      "status": "Directory listing; verify with organizer"
-    },
-    {
-      "title": "EIT Culture & Creativity: RED&Pro Project Manager Job (Remote)",
-      "organization": "EIT Culture & Creativity",
-      "description": "Jobs. Application deadline: 2026-12-10. Confirm eligibility, fees and details with the organizer.",
-      "url": "https://on-the-move.org/index%2ephp/news/eit-culture-creativity-redpro-project-manager-job-remote",
-      "deadline": "2026-12-10",
-      "discipline": "interdisciplinary",
-      "type": "job",
-      "features": "",
-      "country": "",
-      "source": "On the Move",
-      "status": "Directory listing; verify with organizer"
-    },
-    {
-      "title": "EIT Culture & Creativity: RED&Pro Project Manager Job (Remote)",
-      "organization": "EIT Culture & Creativity",
-      "description": "Jobs. Application deadline: 2026-12-10. Confirm eligibility, fees and details with the organizer.",
-      "url": "https://on-the-move.org/index%2Ephp/news/eit-culture-creativity-redpro-project-manager-job-remote",
-      "deadline": "2026-12-10",
-      "discipline": "interdisciplinary",
-      "type": "job",
-      "features": "",
-      "country": "",
-      "source": "On the Move",
-      "status": "Directory listing; verify with organizer"
-    },
-    {
-      "title": "EIT Culture & Creativity: RED&Pro Project Manager Job (Remote)",
-      "organization": "EIT Culture & Creativity",
-      "description": "Jobs. Application deadline: 2026-12-10. Confirm eligibility, fees and details with the organizer.",
-      "url": "https://on-the-move.org/news/eit-culture-creativity-redpro-project-manager-job-remote",
-      "deadline": "2026-12-10",
-      "discipline": "interdisciplinary",
-      "type": "job",
-      "features": "",
-      "country": "",
-      "source": "On the Move",
-      "status": "Directory listing; verify with organizer"
-    },
     {
       "title": "Adirondack Experience: Artist-in-Residence Programme 2027 (USA)",
       "organization": "Adirondack Experience",
@@ -574,6 +522,19 @@
       "type": "grant",
       "features": "",
       "country": "Türkiye",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
+      "title": "Villa Karo: Peer Mentoring in Music and Visual Art (Benin)",
+      "organization": "Villa Karo",
+      "description": "Residencies. Application deadline: 2026-12-20. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/villa-karo-peer-mentoring-music-and-visual-art-benin",
+      "deadline": "2026-12-20",
+      "discipline": "music",
+      "type": "residency",
+      "features": "",
+      "country": "United States",
       "source": "On the Move",
       "status": "Directory listing; verify with organizer"
     },
@@ -1384,6 +1345,19 @@
       "status": "Directory listing; verify with organizer"
     },
     {
+      "title": "EIT Culture & Creativity: Resilience Roadmaps Funding for Pilot Projects with Communities",
+      "organization": "EIT Culture & Creativity",
+      "description": "Project funding. Application deadline: 2027-01-25. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/eit-culture-creativity-resilience-roadmaps-funding-pilot-projects-communities",
+      "deadline": "2027-01-25",
+      "discipline": "interdisciplinary",
+      "type": "grant",
+      "features": "",
+      "country": "",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
       "title": "14th International Ceramics Exhibition Mino (Japan)",
       "organization": "On the Move",
       "description": "Competitions & awards. Application deadline: 2027-01-29. Confirm eligibility, fees and details with the organizer.",
@@ -1419,6 +1393,32 @@
       "type": "competition exhibition",
       "features": "",
       "country": "Japan",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
+      "title": "EUNIC: European Spaces of Culture Worldwide International Cultural Relations Projects",
+      "organization": "EUNIC",
+      "description": "Project funding. Application deadline: 2027-01-29. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/eunic-european-spaces-culture-worldwide-international-cultural-relations-projects",
+      "deadline": "2027-01-29",
+      "discipline": "interdisciplinary",
+      "type": "grant",
+      "features": "",
+      "country": "",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
+      "title": "Prince Claus Seed Awards for Emerging Artists and Cultural Practitioners 2027",
+      "organization": "On the Move",
+      "description": "Competitions & awards. Application deadline: 2027-01-31. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/prince-claus-seed-awards-emerging-artists-and-cultural-practitioners-2027",
+      "deadline": "2027-01-31",
+      "discipline": "interdisciplinary",
+      "type": "competition",
+      "features": "",
+      "country": "United States",
       "source": "On the Move",
       "status": "Directory listing; verify with organizer"
     },
@@ -1471,6 +1471,19 @@
       "type": "residency",
       "features": "",
       "country": "Italy",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
+      "title": "CultureAndHealth Platform: European Call for Projects in Culture and Health 2026-2027 (Remote)",
+      "organization": "CultureAndHealth Platform",
+      "description": "Project funding. Application deadline: 2027-03-30. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/cultureandhealth-platform-european-call-projects-culture-and-health-2026-2027-remote",
+      "deadline": "2027-03-30",
+      "discipline": "interdisciplinary",
+      "type": "grant open-call",
+      "features": "",
+      "country": "",
       "source": "On the Move",
       "status": "Directory listing; verify with organizer"
     },
