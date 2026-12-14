@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-12T09:46:40.526519+00:00",
+  "updatedAt": "2026-12-14T14:32:44.750563+00:00",
   "sources": {
-    "On the Move": 119,
+    "On the Move": 121,
     "Existing Everything Art listing": 9
   },
   "opportunities": [
@@ -1007,6 +1007,19 @@
       "status": "Directory listing; verify with organizer"
     },
     {
+      "title": "Harvard University: Loeb Fellowship at the Graduate School of Design 2027–2028 (USA)",
+      "organization": "Harvard University",
+      "description": "Fellowships. Application deadline: 2027-01-05. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/harvard-university-loeb-fellowship-graduate-school-design-2027-2028-usa",
+      "deadline": "2027-01-05",
+      "discipline": "design",
+      "type": "fellowship",
+      "features": "",
+      "country": "United States",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
       "title": "Kultur | lx: Head of Performing Arts Job (Luxembourg)",
       "organization": "Kultur | lx",
       "description": "Jobs. Application deadline: 2027-01-07. Confirm eligibility, fees and details with the organizer.",
@@ -1068,6 +1081,19 @@
       "type": "residency",
       "features": "",
       "country": "Germany",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
+      "title": "TEJA: 2027 Emergency Residencies Programme for Visual Artists and Cultural Practitioners living in Palestine (Spain)",
+      "organization": "TEJA",
+      "description": "Residencies. Application deadline: 2027-01-10. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/teja-2027-emergency-residencies-programme-visual-artists-and-cultural-practitioners-living",
+      "deadline": "2027-01-10",
+      "discipline": "interdisciplinary",
+      "type": "residency",
+      "features": "",
+      "country": "",
       "source": "On the Move",
       "status": "Directory listing; verify with organizer"
     },
