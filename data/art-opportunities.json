@@ -1,88 +1,10 @@
 {
-  "updatedAt": "2026-12-14T14:32:44.750563+00:00",
+  "updatedAt": "2026-12-15T14:10:55.650754+00:00",
   "sources": {
-    "On the Move": 121,
+    "On the Move": 120,
     "Existing Everything Art listing": 9
   },
   "opportunities": [
-    {
-      "title": "Alexander von Humboldt Foundation: Humboldt Residency Programme 2027 (Germany)",
-      "organization": "Alexander von Humboldt Foundation",
-      "description": "Residencies. Application deadline: 2026-12-14. Confirm eligibility, fees and details with the organizer.",
-      "url": "https://on-the-move.org/index%2ephp/news/alexander-von-humboldt-foundation-humboldt-residency-programme-2027-germany",
-      "deadline": "2026-12-14",
-      "discipline": "interdisciplinary",
-      "type": "residency",
-      "features": "",
-      "country": "Germany",
-      "source": "On the Move",
-      "status": "Directory listing; verify with organizer"
-    },
-    {
-      "title": "Alexander von Humboldt Foundation: Humboldt Residency Programme 2027 (Germany)",
-      "organization": "Alexander von Humboldt Foundation",
-      "description": "Residencies. Application deadline: 2026-12-14. Confirm eligibility, fees and details with the organizer.",
-      "url": "https://on-the-move.org/index%2Ephp/news/alexander-von-humboldt-foundation-humboldt-residency-programme-2027-germany",
-      "deadline": "2026-12-14",
-      "discipline": "interdisciplinary",
-      "type": "residency",
-      "features": "",
-      "country": "Germany",
-      "source": "On the Move",
-      "status": "Directory listing; verify with organizer"
-    },
-    {
-      "title": "Alexander von Humboldt Foundation: Humboldt Residency Programme 2027 (Germany)",
-      "organization": "Alexander von Humboldt Foundation",
-      "description": "Residencies. Application deadline: 2026-12-14. Confirm eligibility, fees and details with the organizer.",
-      "url": "https://on-the-move.org/news/alexander-von-humboldt-foundation-humboldt-residency-programme-2027-germany",
-      "deadline": "2026-12-14",
-      "discipline": "interdisciplinary",
-      "type": "residency",
-      "features": "",
-      "country": "Germany",
-      "source": "On the Move",
-      "status": "Directory listing; verify with organizer"
-    },
-    {
-      "title": "Royal Academy Schools: Postgraduate Programme 2027–2029 (UK)",
-      "organization": "Royal Academy Schools",
-      "description": "Training. Application deadline: 2026-12-14. Confirm eligibility, fees and details with the organizer.",
-      "url": "https://on-the-move.org/index%2ephp/news/royal-academy-schools-postgraduate-programme-2027-2029-uk",
-      "deadline": "2026-12-14",
-      "discipline": "interdisciplinary",
-      "type": "training",
-      "features": "",
-      "country": "United Kingdom",
-      "source": "On the Move",
-      "status": "Directory listing; verify with organizer"
-    },
-    {
-      "title": "Royal Academy Schools: Postgraduate Programme 2027–2029 (UK)",
-      "organization": "Royal Academy Schools",
-      "description": "Training. Application deadline: 2026-12-14. Confirm eligibility, fees and details with the organizer.",
-      "url": "https://on-the-move.org/index%2Ephp/news/royal-academy-schools-postgraduate-programme-2027-2029-uk",
-      "deadline": "2026-12-14",
-      "discipline": "interdisciplinary",
-      "type": "training",
-      "features": "",
-      "country": "United Kingdom",
-      "source": "On the Move",
-      "status": "Directory listing; verify with organizer"
-    },
-    {
-      "title": "Royal Academy Schools: Postgraduate Programme 2027–2029 (UK)",
-      "organization": "Royal Academy Schools",
-      "description": "Training. Application deadline: 2026-12-14. Confirm eligibility, fees and details with the organizer.",
-      "url": "https://on-the-move.org/news/royal-academy-schools-postgraduate-programme-2027-2029-uk",
-      "deadline": "2026-12-14",
-      "discipline": "interdisciplinary",
-      "type": "training",
-      "features": "",
-      "country": "United Kingdom",
-      "source": "On the Move",
-      "status": "Directory listing; verify with organizer"
-    },
     {
       "title": "Associazione Manifestazioni Ascona: Festival Artisti di Strada Ascona 2027 for Street Artists (Switzerland)",
       "organization": "Associazione Manifestazioni Ascona",
@@ -253,6 +175,19 @@
       "status": "Directory listing; verify with organizer"
     },
     {
+      "title": "Yves Klein Foundation: Research Grant 2027 (Switzerland)",
+      "organization": "Yves Klein Foundation",
+      "description": "Fellowships. Application deadline: 2026-12-16. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/yves-klein-foundation-research-grant-2027-switzerland",
+      "deadline": "2026-12-16",
+      "discipline": "interdisciplinary",
+      "type": "fellowship grant",
+      "features": "",
+      "country": "Switzerland",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
       "title": "EUNIC: Network Manager Job (Belgium)",
       "organization": "EUNIC",
       "description": "Jobs. Application deadline: 2026-12-17. Confirm eligibility, fees and details with the organizer.",
@@ -379,6 +314,19 @@
       "type": "grant",
       "features": "",
       "country": "Türkiye",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
+      "title": "AOYF/Centre de la photographie Genève: 7th AOYF Human Rights Photography Prize (Switzerland)",
+      "organization": "AOYF/Centre de la photographie Genève",
+      "description": "Competitions & awards. Application deadline: 2026-12-20. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/aoyfcentre-de-la-photographie-geneve-7th-aoyf-human-rights-photography-prize-switzerland",
+      "deadline": "2026-12-20",
+      "discipline": "photo",
+      "type": "competition",
+      "features": "",
+      "country": "Switzerland",
       "source": "On the Move",
       "status": "Directory listing; verify with organizer"
     },
@@ -1007,6 +955,19 @@
       "status": "Directory listing; verify with organizer"
     },
     {
+      "title": "Rencontres Audiovisuelles: Video Mapping Awards 2027 (France)",
+      "organization": "Rencontres Audiovisuelles",
+      "description": "Presenting work. Application deadline: 2027-01-04. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/rencontres-audiovisuelles-video-mapping-awards-2027-france",
+      "deadline": "2027-01-04",
+      "discipline": "interdisciplinary",
+      "type": "open-call exhibition competition",
+      "features": "",
+      "country": "France",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
       "title": "Harvard University: Loeb Fellowship at the Graduate School of Design 2027–2028 (USA)",
       "organization": "Harvard University",
       "description": "Fellowships. Application deadline: 2027-01-05. Confirm eligibility, fees and details with the organizer.",
@@ -1016,6 +977,19 @@
       "type": "fellowship",
       "features": "",
       "country": "United States",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
+      "title": "St. Regis Venice/Artelier: Pop-up Installation during the Venice Architecture Biennale 2027 (Italy)",
+      "organization": "St. Regis Venice/Artelier",
+      "description": "Presenting work. Application deadline: 2027-01-05. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/st-regis-veniceartelier-pop-installation-during-venice-architecture-biennale-2027-italy",
+      "deadline": "2027-01-05",
+      "discipline": "interdisciplinary",
+      "type": "open-call exhibition",
+      "features": "",
+      "country": "Italy",
       "source": "On the Move",
       "status": "Directory listing; verify with organizer"
     },
@@ -1341,6 +1315,19 @@
       "type": "grant",
       "features": "",
       "country": "Japan",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
+      "title": "GreenBeat Nexus: Supporting the Green Transition of the European Music Sector Open Call #1",
+      "organization": "GreenBeat Nexus",
+      "description": "Project funding. Application deadline: 2027-02-15. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/greenbeat-nexus-supporting-green-transition-european-music-sector-open-call-1",
+      "deadline": "2027-02-15",
+      "discipline": "music",
+      "type": "grant open-call",
+      "features": "",
+      "country": "United States",
       "source": "On the Move",
       "status": "Directory listing; verify with organizer"
     },
