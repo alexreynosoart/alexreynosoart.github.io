@@ -1,23 +1,10 @@
 {
-  "updatedAt": "2026-12-16T08:42:45.583467+00:00",
+  "updatedAt": "2026-12-17T06:09:17.394394+00:00",
   "sources": {
-    "On the Move": 109,
+    "On the Move": 110,
     "Existing Everything Art listing": 9
   },
   "opportunities": [
-    {
-      "title": "Yves Klein Foundation: Research Grant 2027 (Switzerland)",
-      "organization": "Yves Klein Foundation",
-      "description": "Fellowships. Application deadline: 2026-12-16. Confirm eligibility, fees and details with the organizer.",
-      "url": "https://on-the-move.org/news/yves-klein-foundation-research-grant-2027-switzerland",
-      "deadline": "2026-12-16",
-      "discipline": "interdisciplinary",
-      "type": "fellowship grant",
-      "features": "",
-      "country": "Switzerland",
-      "source": "On the Move",
-      "status": "Directory listing; verify with organizer"
-    },
     {
       "title": "EUNIC: Network Manager Job (Belgium)",
       "organization": "EUNIC",
@@ -851,6 +838,19 @@
       "status": "Directory listing; verify with organizer"
     },
     {
+      "title": "POLARIS Call for Evaluators (Remote)",
+      "organization": "On the Move",
+      "description": "Jobs. Application deadline: 2027-01-08. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/polaris-call-evaluators-remote",
+      "deadline": "2027-01-08",
+      "discipline": "interdisciplinary",
+      "type": "job open-call",
+      "features": "",
+      "country": "",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
       "title": "Arab Arts Focus: 2027 Call for Arab Performances (Egypt)",
       "organization": "Arab Arts Focus",
       "description": "Presenting work. Application deadline: 2027-01-09. Confirm eligibility, fees and details with the organizer.",
@@ -1133,6 +1133,19 @@
       "type": "competition",
       "features": "",
       "country": "United States",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
+      "title": "Invisible Cartographies: 2027 Residency on Neurodivergence and the Sensory Experience of Space (Serbia)",
+      "organization": "Invisible Cartographies",
+      "description": "Residencies. Application deadline: 2027-02-01. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/invisible-cartographies-2027-residency-neurodivergence-and-sensory-experience-space-serbia",
+      "deadline": "2027-02-01",
+      "discipline": "interdisciplinary",
+      "type": "residency",
+      "features": "",
+      "country": "Serbia",
       "source": "On the Move",
       "status": "Directory listing; verify with organizer"
     },
