@@ -1,36 +1,10 @@
 {
-  "updatedAt": "2026-12-17T06:09:17.394394+00:00",
+  "updatedAt": "2026-12-18T05:38:25.048590+00:00",
   "sources": {
-    "On the Move": 110,
+    "On the Move": 109,
     "Existing Everything Art listing": 9
   },
   "opportunities": [
-    {
-      "title": "EUNIC: Network Manager Job (Belgium)",
-      "organization": "EUNIC",
-      "description": "Jobs. Application deadline: 2026-12-17. Confirm eligibility, fees and details with the organizer.",
-      "url": "https://on-the-move.org/index%2Ephp/news/eunic-network-manager-job-belgium",
-      "deadline": "2026-12-17",
-      "discipline": "interdisciplinary",
-      "type": "job",
-      "features": "",
-      "country": "Belgium",
-      "source": "On the Move",
-      "status": "Directory listing; verify with organizer"
-    },
-    {
-      "title": "EUNIC: Network Manager Job (Belgium)",
-      "organization": "EUNIC",
-      "description": "Jobs. Application deadline: 2026-12-17. Confirm eligibility, fees and details with the organizer.",
-      "url": "https://on-the-move.org/news/eunic-network-manager-job-belgium",
-      "deadline": "2026-12-17",
-      "discipline": "interdisciplinary",
-      "type": "job",
-      "features": "",
-      "country": "Belgium",
-      "source": "On the Move",
-      "status": "Directory listing; verify with organizer"
-    },
     {
       "title": "Emmanuel College: Artist Residencies in Ceramics, Photography, Printmaking and Social Practice 2027 (USA)",
       "organization": "Emmanuel College",
@@ -730,6 +704,19 @@
       "type": "residency",
       "features": "",
       "country": "United States",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
+      "title": "British Council/Villa Karo: Design for Climate 2027 Residency for UK and West African-based Designers (Benin)",
+      "organization": "British Council/Villa Karo",
+      "description": "Residencies. Application deadline: 2027-01-04. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/british-councilvilla-karo-design-climate-2027-residency-uk-and-west-african-based-designers",
+      "deadline": "2027-01-04",
+      "discipline": "design",
+      "type": "residency",
+      "features": "",
+      "country": "United Kingdom",
       "source": "On the Move",
       "status": "Directory listing; verify with organizer"
     },
