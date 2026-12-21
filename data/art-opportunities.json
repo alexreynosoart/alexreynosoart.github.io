@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-21T05:55:08.069285+00:00",
+  "updatedAt": "2026-12-21T15:49:24.899629+00:00",
   "sources": {
-    "On the Move": 132,
+    "On the Move": 133,
     "Existing Everything Art listing": 9
   },
   "opportunities": [
@@ -1222,6 +1222,19 @@
       "deadline": "2027-01-18",
       "discipline": "interdisciplinary",
       "type": "residency open-call",
+      "features": "",
+      "country": "",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
+      "title": "EU-COM-E: Call for Participatory Art Projects (Germany, France, Italy)",
+      "organization": "EU-COM-E",
+      "description": "Training. Application deadline: 2027-01-20. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/eu-com-e-call-participatory-art-projects-germany-france-italy",
+      "deadline": "2027-01-20",
+      "discipline": "interdisciplinary",
+      "type": "training open-call",
       "features": "",
       "country": "",
       "source": "On the Move",
