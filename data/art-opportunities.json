@@ -1,62 +1,10 @@
 {
-  "updatedAt": "2026-12-19T05:28:48.714315+00:00",
+  "updatedAt": "2026-12-21T05:55:08.069285+00:00",
   "sources": {
-    "On the Move": 136,
+    "On the Move": 132,
     "Existing Everything Art listing": 9
   },
   "opportunities": [
-    {
-      "title": "AOYF/Centre de la photographie Genève: 7th AOYF Human Rights Photography Prize (Switzerland)",
-      "organization": "AOYF/Centre de la photographie Genève",
-      "description": "Competitions & awards. Application deadline: 2026-12-20. Confirm eligibility, fees and details with the organizer.",
-      "url": "https://on-the-move.org/index%2ephp/news/aoyfcentre-de-la-photographie-geneve-7th-aoyf-human-rights-photography-prize-switzerland",
-      "deadline": "2026-12-20",
-      "discipline": "photo",
-      "type": "competition",
-      "features": "",
-      "country": "Switzerland",
-      "source": "On the Move",
-      "status": "Directory listing; verify with organizer"
-    },
-    {
-      "title": "AOYF/Centre de la photographie Genève: 7th AOYF Human Rights Photography Prize (Switzerland)",
-      "organization": "AOYF/Centre de la photographie Genève",
-      "description": "Competitions & awards. Application deadline: 2026-12-20. Confirm eligibility, fees and details with the organizer.",
-      "url": "https://on-the-move.org/news/aoyfcentre-de-la-photographie-geneve-7th-aoyf-human-rights-photography-prize-switzerland",
-      "deadline": "2026-12-20",
-      "discipline": "photo",
-      "type": "competition",
-      "features": "",
-      "country": "Switzerland",
-      "source": "On the Move",
-      "status": "Directory listing; verify with organizer"
-    },
-    {
-      "title": "Villa Karo: Peer Mentoring in Music and Visual Art (Benin)",
-      "organization": "Villa Karo",
-      "description": "Residencies. Application deadline: 2026-12-20. Confirm eligibility, fees and details with the organizer.",
-      "url": "https://on-the-move.org/index%2ephp/news/villa-karo-peer-mentoring-music-and-visual-art-benin",
-      "deadline": "2026-12-20",
-      "discipline": "music",
-      "type": "residency",
-      "features": "",
-      "country": "United States",
-      "source": "On the Move",
-      "status": "Directory listing; verify with organizer"
-    },
-    {
-      "title": "Villa Karo: Peer Mentoring in Music and Visual Art (Benin)",
-      "organization": "Villa Karo",
-      "description": "Residencies. Application deadline: 2026-12-20. Confirm eligibility, fees and details with the organizer.",
-      "url": "https://on-the-move.org/news/villa-karo-peer-mentoring-music-and-visual-art-benin",
-      "deadline": "2026-12-20",
-      "discipline": "music",
-      "type": "residency",
-      "features": "",
-      "country": "United States",
-      "source": "On the Move",
-      "status": "Directory listing; verify with organizer"
-    },
     {
       "title": "European Commission: Experts for the New European Bauhaus Prizes 2027",
       "organization": "European Commission",
