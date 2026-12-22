@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-22T00:49:20.294583+00:00",
+  "updatedAt": "2026-12-22T14:22:32.693710+00:00",
   "sources": {
-    "On the Move": 127,
+    "On the Move": 128,
     "Existing Everything Art listing": 9
   },
   "opportunities": [
@@ -990,6 +990,19 @@
       "type": "residency",
       "features": "",
       "country": "",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
+      "title": "Kucku Residence 2027 on ‘Kucku Sapiens’ (Finland)",
+      "organization": "On the Move",
+      "description": "Residencies. Application deadline: 2027-01-11. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/kucku-residence-2027-kucku-sapiens-finland",
+      "deadline": "2027-01-11",
+      "discipline": "interdisciplinary",
+      "type": "residency",
+      "features": "",
+      "country": "Finland",
       "source": "On the Move",
       "status": "Directory listing; verify with organizer"
     },
