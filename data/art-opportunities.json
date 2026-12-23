@@ -1,49 +1,10 @@
 {
-  "updatedAt": "2026-12-22T14:22:32.693710+00:00",
+  "updatedAt": "2026-12-23T06:17:19.814948+00:00",
   "sources": {
-    "On the Move": 128,
+    "On the Move": 127,
     "Existing Everything Art listing": 9
   },
   "opportunities": [
-    {
-      "title": "Sado Island Galaxy Art Festival 2027 (Japan)",
-      "organization": "On the Move",
-      "description": "Presenting work. Application deadline: 2026-12-22. Confirm eligibility, fees and details with the organizer.",
-      "url": "https://on-the-move.org/index%2Ephp/news/sado-island-galaxy-art-festival-2027-japan",
-      "deadline": "2026-12-22",
-      "discipline": "interdisciplinary",
-      "type": "open-call exhibition",
-      "features": "",
-      "country": "Japan",
-      "source": "On the Move",
-      "status": "Directory listing; verify with organizer"
-    },
-    {
-      "title": "Sado Island Galaxy Art Festival 2027 (Japan)",
-      "organization": "On the Move",
-      "description": "Presenting work. Application deadline: 2026-12-22. Confirm eligibility, fees and details with the organizer.",
-      "url": "https://on-the-move.org/index%2ephp/news/sado-island-galaxy-art-festival-2027-japan",
-      "deadline": "2026-12-22",
-      "discipline": "interdisciplinary",
-      "type": "open-call exhibition",
-      "features": "",
-      "country": "Japan",
-      "source": "On the Move",
-      "status": "Directory listing; verify with organizer"
-    },
-    {
-      "title": "Sado Island Galaxy Art Festival 2027 (Japan)",
-      "organization": "On the Move",
-      "description": "Presenting work. Application deadline: 2026-12-22. Confirm eligibility, fees and details with the organizer.",
-      "url": "https://on-the-move.org/news/sado-island-galaxy-art-festival-2027-japan",
-      "deadline": "2026-12-22",
-      "discipline": "interdisciplinary",
-      "type": "open-call exhibition",
-      "features": "",
-      "country": "Japan",
-      "source": "On the Move",
-      "status": "Directory listing; verify with organizer"
-    },
     {
       "title": "Professional Dance Education in Prison Contexts Training 2027 (Italy)",
       "organization": "On the Move",
@@ -197,6 +158,19 @@
       "type": "resource",
       "features": "",
       "country": "United Kingdom",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
+      "title": "Gnration/Teatro das Figuras: Performance Work in Media Art Residency and Presentation 2027 (Portugal)",
+      "organization": "Gnration/Teatro das Figuras",
+      "description": "Residencies. Application deadline: 2026-12-29. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/gnrationteatro-das-figuras-performance-work-media-art-residency-and-presentation-2027-portugal",
+      "deadline": "2026-12-29",
+      "discipline": "digital",
+      "type": "residency",
+      "features": "",
+      "country": "Portugal",
       "source": "On the Move",
       "status": "Directory listing; verify with organizer"
     },
@@ -1159,6 +1133,19 @@
       "type": "residency open-call",
       "features": "",
       "country": "",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
+      "title": "MECAM: Residential Fellowships for Postdoctoral and Advanced Scholars (Tunisia)",
+      "organization": "MECAM",
+      "description": "Fellowships. Application deadline: 2027-01-18. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/mecam-residential-fellowships-postdoctoral-and-advanced-scholars-tunisia",
+      "deadline": "2027-01-18",
+      "discipline": "interdisciplinary",
+      "type": "fellowship residency",
+      "features": "",
+      "country": "Tunisia",
       "source": "On the Move",
       "status": "Directory listing; verify with organizer"
     },
