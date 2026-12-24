@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-24T06:24:58.459635+00:00",
+  "updatedAt": "2026-12-24T14:11:37.280183+00:00",
   "sources": {
-    "On the Move": 124,
+    "On the Move": 125,
     "Existing Everything Art listing": 9
   },
   "opportunities": [
@@ -639,6 +639,19 @@
       "type": "residency",
       "features": "",
       "country": "United Kingdom",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
+      "title": "IMMA: Creative Europe Grant Writer (Remote)",
+      "organization": "IMMA",
+      "description": "Jobs. Application deadline: 2027-01-04. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/imma-creative-europe-grant-writer-remote",
+      "deadline": "2027-01-04",
+      "discipline": "writing",
+      "type": "job grant",
+      "features": "",
+      "country": "",
       "source": "On the Move",
       "status": "Directory listing; verify with organizer"
     },
