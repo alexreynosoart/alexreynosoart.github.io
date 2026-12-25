@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-25T06:29:47.805787+00:00",
+  "updatedAt": "2026-12-25T18:51:04.970543+00:00",
   "sources": {
-    "On the Move": 122,
+    "On the Move": 123,
     "Existing Everything Art listing": 9
   },
   "opportunities": [
@@ -574,6 +574,19 @@
       "type": "residency",
       "features": "",
       "country": "United States",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
+      "title": "421: Residency for Artists in West Asia, North Africa and South Asia 2027 (UAE)",
+      "organization": "421",
+      "description": "Residencies. Application deadline: 2027-01-03. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/421-residency-artists-west-asia-north-africa-and-south-asia-2027-uae",
+      "deadline": "2027-01-03",
+      "discipline": "interdisciplinary",
+      "type": "residency",
+      "features": "",
+      "country": "United Arab Emirates",
       "source": "On the Move",
       "status": "Directory listing; verify with organizer"
     },
