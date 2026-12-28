@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-25T18:51:04.970543+00:00",
+  "updatedAt": "2026-12-28T06:58:47.691956+00:00",
   "sources": {
-    "On the Move": 123,
+    "On the Move": 124,
     "Existing Everything Art listing": 9
   },
   "opportunities": [
@@ -1250,6 +1250,19 @@
       "type": "competition",
       "features": "",
       "country": "United States",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
+      "title": "SAC International Curatorial Residency Programme 2027 (Spain, Remote)",
+      "organization": "On the Move",
+      "description": "Residencies. Application deadline: 2027-01-31. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/sac-international-curatorial-residency-programme-2027-spain-remote",
+      "deadline": "2027-01-31",
+      "discipline": "interdisciplinary",
+      "type": "residency",
+      "features": "",
+      "country": "Spain",
       "source": "On the Move",
       "status": "Directory listing; verify with organizer"
     },
