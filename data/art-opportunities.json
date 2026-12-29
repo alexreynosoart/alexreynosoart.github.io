@@ -1,88 +1,10 @@
 {
-  "updatedAt": "2026-12-28T06:58:47.691956+00:00",
+  "updatedAt": "2026-12-29T07:25:35.797722+00:00",
   "sources": {
-    "On the Move": 124,
+    "On the Move": 119,
     "Existing Everything Art listing": 9
   },
   "opportunities": [
-    {
-      "title": "Narva Art Residency: Artistic Research Fellowship 2027 on ‘Commoning Securities, Green Practices and Livelihoods’ (Estonia)",
-      "organization": "Narva Art Residency",
-      "description": "Residencies. Application deadline: 2026-12-28. Confirm eligibility, fees and details with the organizer.",
-      "url": "https://on-the-move.org/index%2Ephp/news/narva-art-residency-artistic-research-fellowship-2027-commoning-securities-green-practices-and",
-      "deadline": "2026-12-28",
-      "discipline": "interdisciplinary",
-      "type": "residency fellowship",
-      "features": "",
-      "country": "Estonia",
-      "source": "On the Move",
-      "status": "Directory listing; verify with organizer"
-    },
-    {
-      "title": "Narva Art Residency: Artistic Research Fellowship 2027 on ‘Commoning Securities, Green Practices and Livelihoods’ (Estonia)",
-      "organization": "Narva Art Residency",
-      "description": "Residencies. Application deadline: 2026-12-28. Confirm eligibility, fees and details with the organizer.",
-      "url": "https://on-the-move.org/index%2ephp/news/narva-art-residency-artistic-research-fellowship-2027-commoning-securities-green-practices-and",
-      "deadline": "2026-12-28",
-      "discipline": "interdisciplinary",
-      "type": "residency fellowship",
-      "features": "",
-      "country": "Estonia",
-      "source": "On the Move",
-      "status": "Directory listing; verify with organizer"
-    },
-    {
-      "title": "Narva Art Residency: Artistic Research Fellowship 2027 on ‘Commoning Securities, Green Practices and Livelihoods’ (Estonia)",
-      "organization": "Narva Art Residency",
-      "description": "Residencies. Application deadline: 2026-12-28. Confirm eligibility, fees and details with the organizer.",
-      "url": "https://on-the-move.org/news/narva-art-residency-artistic-research-fellowship-2027-commoning-securities-green-practices-and",
-      "deadline": "2026-12-28",
-      "discipline": "interdisciplinary",
-      "type": "residency fellowship",
-      "features": "",
-      "country": "Estonia",
-      "source": "On the Move",
-      "status": "Directory listing; verify with organizer"
-    },
-    {
-      "title": "Ukrainian Cultural Foundation/Cultural Vistas: Artistic Mobility for Ukrainian Arts Workers 2027",
-      "organization": "Ukrainian Cultural Foundation/Cultural Vistas",
-      "description": "Meeting & networking. Application deadline: 2026-12-28. Confirm eligibility, fees and details with the organizer.",
-      "url": "https://on-the-move.org/index%2Ephp/news/ukrainian-cultural-foundationcultural-vistas-artistic-mobility-ukrainian-arts-workers-2027",
-      "deadline": "2026-12-28",
-      "discipline": "interdisciplinary",
-      "type": "resource",
-      "features": "",
-      "country": "United Kingdom",
-      "source": "On the Move",
-      "status": "Directory listing; verify with organizer"
-    },
-    {
-      "title": "Ukrainian Cultural Foundation/Cultural Vistas: Artistic Mobility for Ukrainian Arts Workers 2027",
-      "organization": "Ukrainian Cultural Foundation/Cultural Vistas",
-      "description": "Meeting & networking. Application deadline: 2026-12-28. Confirm eligibility, fees and details with the organizer.",
-      "url": "https://on-the-move.org/index%2ephp/news/ukrainian-cultural-foundationcultural-vistas-artistic-mobility-ukrainian-arts-workers-2027",
-      "deadline": "2026-12-28",
-      "discipline": "interdisciplinary",
-      "type": "resource",
-      "features": "",
-      "country": "United Kingdom",
-      "source": "On the Move",
-      "status": "Directory listing; verify with organizer"
-    },
-    {
-      "title": "Ukrainian Cultural Foundation/Cultural Vistas: Artistic Mobility for Ukrainian Arts Workers 2027",
-      "organization": "Ukrainian Cultural Foundation/Cultural Vistas",
-      "description": "Meeting & networking. Application deadline: 2026-12-28. Confirm eligibility, fees and details with the organizer.",
-      "url": "https://on-the-move.org/news/ukrainian-cultural-foundationcultural-vistas-artistic-mobility-ukrainian-arts-workers-2027",
-      "deadline": "2026-12-28",
-      "discipline": "interdisciplinary",
-      "type": "resource",
-      "features": "",
-      "country": "United Kingdom",
-      "source": "On the Move",
-      "status": "Directory listing; verify with organizer"
-    },
     {
       "title": "Gnration/Teatro das Figuras: Performance Work in Media Art Residency and Presentation 2027 (Portugal)",
       "organization": "Gnration/Teatro das Figuras",
@@ -1289,6 +1211,19 @@
       "type": "residency",
       "features": "",
       "country": "Serbia",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
+      "title": "Gasworks/Upė Foundation: 2027 Residency for Artists in the Baltics (UK)",
+      "organization": "Gasworks/Upė Foundation",
+      "description": "Residencies. Application deadline: 2027-02-02. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/gasworksupe-foundation-2027-residency-artists-baltics-uk",
+      "deadline": "2027-02-02",
+      "discipline": "interdisciplinary",
+      "type": "residency",
+      "features": "",
+      "country": "United Kingdom",
       "source": "On the Move",
       "status": "Directory listing; verify with organizer"
     },
