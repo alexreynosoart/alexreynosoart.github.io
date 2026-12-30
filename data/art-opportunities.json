@@ -1,23 +1,10 @@
 {
-  "updatedAt": "2026-12-29T07:25:35.797722+00:00",
+  "updatedAt": "2026-12-30T06:51:59.004403+00:00",
   "sources": {
     "On the Move": 119,
     "Existing Everything Art listing": 9
   },
   "opportunities": [
-    {
-      "title": "Gnration/Teatro das Figuras: Performance Work in Media Art Residency and Presentation 2027 (Portugal)",
-      "organization": "Gnration/Teatro das Figuras",
-      "description": "Residencies. Application deadline: 2026-12-29. Confirm eligibility, fees and details with the organizer.",
-      "url": "https://on-the-move.org/news/gnrationteatro-das-figuras-performance-work-media-art-residency-and-presentation-2027-portugal",
-      "deadline": "2026-12-29",
-      "discipline": "digital",
-      "type": "residency",
-      "features": "",
-      "country": "Portugal",
-      "source": "On the Move",
-      "status": "Directory listing; verify with organizer"
-    },
     {
       "title": "AIR InSILo: 2027 Residency ‘When the Hourless Seeps’ (Austria)",
       "organization": "AIR InSILo",
@@ -886,6 +873,19 @@
       "type": "competition",
       "features": "",
       "country": "Germany",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
+      "title": "University of Saskatchewan: Structurist Creative Research Fellowship 2027–2028 (Canada)",
+      "organization": "University of Saskatchewan",
+      "description": "Fellowships. Application deadline: 2027-01-12. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/university-saskatchewan-structurist-creative-research-fellowship-2027-2028-canada",
+      "deadline": "2027-01-12",
+      "discipline": "interdisciplinary",
+      "type": "fellowship",
+      "features": "",
+      "country": "Canada",
       "source": "On the Move",
       "status": "Directory listing; verify with organizer"
     },
