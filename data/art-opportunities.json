@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-31T06:53:06.655491+00:00",
+  "updatedAt": "2026-12-31T19:59:34.101429+00:00",
   "sources": {
-    "On the Move": 104,
+    "On the Move": 105,
     "Existing Everything Art listing": 9
   },
   "opportunities": [
@@ -834,6 +834,19 @@
       "type": "training open-call",
       "features": "",
       "country": "",
+      "source": "On the Move",
+      "status": "Directory listing; verify with organizer"
+    },
+    {
+      "title": "Snark: Research Residency 2027 (Italy)",
+      "organization": "Snark",
+      "description": "Residencies. Application deadline: 2027-01-22. Confirm eligibility, fees and details with the organizer.",
+      "url": "https://on-the-move.org/news/snark-research-residency-2027-italy",
+      "deadline": "2027-01-22",
+      "discipline": "interdisciplinary",
+      "type": "residency",
+      "features": "",
+      "country": "Italy",
       "source": "On the Move",
       "status": "Directory listing; verify with organizer"
     },
