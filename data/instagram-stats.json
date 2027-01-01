@@ -2,20 +2,20 @@
   "platform": "instagram",
   "followers": 0,
   "posts": null,
-  "updatedAt": "2027-01-01T07:09:15+00:00",
+  "updatedAt": "2027-01-01T19:58:21+00:00",
   "tiktok": {
     "count": 0,
     "detail": 0,
-    "updatedAt": "2027-01-01T07:09:15+00:00"
+    "updatedAt": "2027-01-01T19:58:21+00:00"
   },
   "facebook": {
     "count": 0,
     "detail": null,
-    "updatedAt": "2027-01-01T07:09:15+00:00"
+    "updatedAt": "2027-01-01T19:58:21+00:00"
   },
   "youtube": {
     "count": 0,
     "detail": 0,
-    "updatedAt": "2027-01-01T07:09:15+00:00"
+    "updatedAt": "2027-01-01T19:58:21+00:00"
   }
 }
